@@ -3,7 +3,7 @@
 // (see index.html's mode-toggle) — this file only drives #traditional-panel.
 
 const SOURCE_LABELS = {
-  tagteam: "TagTeam bookmark",
+  tagteam: "BKC Website content",
   buzz: "Berkman Buzz",
   youtube: "YouTube video",
   publication: "Publication",

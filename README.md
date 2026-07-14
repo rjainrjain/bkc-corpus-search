@@ -1,9 +1,9 @@
 # BKC Corpus Search
 
 A static, client-side search interface over the **actual archival items** in the
-[BKC Archive Wiki](https://github.com/szgrune/bkc-archive-wiki) — TagTeam
-bookmarks, Berkman Buzz newsletters, YouTube videos (+ full transcripts), and
-BKC publications. It indexes the raw archive data itself, not the wiki's
+[BKC Archive Wiki](https://github.com/szgrune/bkc-archive-wiki) — BKC website
+content (curated via Harvard TagTeam), Berkman Buzz newsletters, YouTube videos
+(+ full transcripts), and BKC publications. It indexes the raw archive data itself, not the wiki's
 LLM-written synthesis prose (`topics/`, `people/`, `orgs/`, `events/`) — though
 it does reuse the *structure* of those pages (see below).
 

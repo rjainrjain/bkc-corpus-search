@@ -123,10 +123,18 @@ body {
   background: var(--card-bg);
   position: sticky;
   top: 1rem;
+  max-height: calc(100vh - 2rem);
+  overflow-y: auto;
 }
 
 .facet-group {
   margin-bottom: 1.25rem;
+}
+
+.facet-options.is-scrollable {
+  max-height: 220px;
+  overflow-y: auto;
+  padding-right: .25rem;
 }
 
 .facet-group:last-child { margin-bottom: 0; }

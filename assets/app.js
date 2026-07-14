@@ -106,9 +106,13 @@ async function renderFacets() {
     const expanded = state.facetExpanded.has(key);
     const visible = expanded ? entries : entries.slice(0, FACET_INITIAL_VISIBLE);
 
+    const optionsBox = document.createElement("div");
+    optionsBox.className = "facet-options";
+    if (expanded) optionsBox.classList.add("is-scrollable");
     for (const [value, count] of visible) {
-      group.appendChild(renderFacetOption(key, value, count));
+      optionsBox.appendChild(renderFacetOption(key, value, count));
     }
+    group.appendChild(optionsBox);
 
     if (entries.length > FACET_INITIAL_VISIBLE) {
       const toggle = document.createElement("button");

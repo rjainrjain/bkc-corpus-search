@@ -1,0 +1,66 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>BKC Archive Search</title>
+<link rel="stylesheet" href="assets/style.css">
+</head>
+<body>
+<div class="page">
+
+  <header class="site-header">
+    <h1>BKC Archive Search</h1>
+    <p class="subtitle">Search across the Berkman Klein Center's curated link feed, Berkman Buzz newsletters, YouTube library, and publications.</p>
+  </header>
+
+  <nav class="mode-toggle" role="tablist" aria-label="Search mode">
+    <button class="mode-btn is-active" role="tab" aria-selected="true" data-mode="traditional">
+      Traditional Search
+    </button>
+    <button class="mode-btn is-disabled" role="tab" aria-selected="false" data-mode="historian" disabled
+      title="Coming soon — ask the Berkie Historian (NextSpace LLM engine) directly">
+      Berkie Historian <span class="badge">soon</span>
+    </button>
+    <button class="mode-btn is-disabled" role="tab" aria-selected="false" data-mode="socratic" disabled
+      title="Coming soon — a council of AI personas explores the archive together">
+      Socratic Council <span class="badge">soon</span>
+    </button>
+  </nav>
+
+  <main id="traditional-panel" class="panel">
+
+    <form id="search-form" class="search-form" autocomplete="off">
+      <input
+        id="search-input"
+        type="search"
+        name="q"
+        placeholder="Search the archive — try a name, topic, or phrase&hellip;"
+        aria-label="Search query"
+      >
+    </form>
+
+    <div class="layout">
+      <aside id="facets" class="facets" aria-label="Filters">
+        <p class="facets-loading">Loading filters&hellip;</p>
+      </aside>
+
+      <section class="results-area">
+        <p id="results-summary" class="results-summary" aria-live="polite"></p>
+        <ol id="results" class="results-list"></ol>
+      </section>
+    </div>
+
+  </main>
+
+  <footer class="site-footer">
+    <p>
+      Data from the <a href="https://github.com/szgrune/bkc-archive-wiki">BKC Archive Wiki</a>.
+      Search results link to a cached detail page with a link out to the original source.
+    </p>
+  </footer>
+
+</div>
+<script type="module" src="assets/app.js"></script>
+</body>
+</html>

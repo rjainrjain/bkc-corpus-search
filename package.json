@@ -1,0 +1,15 @@
+{
+  "name": "bkc-corpus-search",
+  "private": true,
+  "version": "1.0.0",
+  "description": "Traditional keyword + faceted search interface over the BKC archive wiki corpus.",
+  "scripts": {
+    "build:data": "python3 scripts/build_index.py",
+    "build:index": "pagefind --site dist",
+    "build": "npm run build:data && npm run build:index",
+    "serve": "npx http-server dist -p 8080"
+  },
+  "devDependencies": {
+    "pagefind": "^1.3.0"
+  }
+}
